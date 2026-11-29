@@ -1,0 +1,60 @@
+.inicio-titulo {
+  margin: 0 0 4px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.inicio-sub {
+  margin: 0 0 28px;
+  color: var(--color-texto-suave);
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta {
+  display: block;
+  padding: 28px;
+  background: #fff;
+  border-top: 5px solid var(--color-principal);
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  color: var(--color-texto);
+  text-decoration: none;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta-icono {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: rgba(253, 126, 20, 0.13);
+  color: var(--color-principal);
+  font-size: 26px;
+}
+
+.tarjeta h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.tarjeta p {
+  margin: 0;
+  color: var(--color-texto-suave);
+  font-size: 14px;
+  line-height: 1.5;
+}

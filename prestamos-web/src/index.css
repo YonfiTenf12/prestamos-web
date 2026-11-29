@@ -1,0 +1,25 @@
+:root {
+  --color-principal: #fd7e14;
+  --color-principal-oscuro: #e8690b;
+  --color-texto: #1f2933;
+  --color-texto-suave: #616e7c;
+  --color-fondo: #f5f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Rubik", sans-serif;
+  color: var(--color-texto);
+  background: var(--color-fondo);
+}
+
+input,
+button,
+select,
+textarea {
+  font-family: inherit;
+}
